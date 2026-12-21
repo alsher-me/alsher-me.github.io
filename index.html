@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ali Sher portfolio</title>
+<meta name="claude:search" content="Portfolio of Ali Sher, a mechanical engineering graduate student focused on manufacturing. It has headline figures, filterable experience, project summaries, skills and contact details in an engineering-drawing style.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* engineering drawing sheet: ruled sections, mono annotations, one red callout colour */
+:root{--bg:#f4f6f8;--panel:#fff;--ink:#14202b;--mute:#556573;--line:#c9d3dc;--accent:#b8001f;--disp:'Barlow Condensed',Impact,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e161e;--panel:#15202b;--ink:#e8eef3;--mute:#9aabb9;--line:#2b3b4a;--accent:#ff5c6c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e161e;--panel:#15202b;--ink:#e8eef3;--mute:#9aabb9;--line:#2b3b4a;--accent:#ff5c6c;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--disp);line-height:1.05;text-wrap:balance}h2{font-size:2.2rem;margin-bottom:20px}h3{font-size:1.45rem}
+a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.m{font-family:var(--mono);font-size:.78rem;color:var(--mute)}
+section{padding:52px 0;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}nav .w{display:flex;flex-wrap:wrap;gap:6px 20px;padding-top:12px;padding-bottom:12px}nav b{font:700 1.3rem var(--disp);margin-right:auto}nav a{text-decoration:none;font-size:.9rem}</style>
+<nav><div class="w"><b>Ali Sher</b><a href="#now">Now</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+
+<style>.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding-top:56px;padding-bottom:40px}.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);margin:10px 0 16px}.hero h1 span{color:var(--accent)}.hero p{max-width:56ch}.hero svg{width:100%;background:var(--panel);border:1px solid var(--line)}.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:var(--panel);margin-bottom:48px}.stats div{padding:18px;border-left:1px solid var(--line)}.stats div:first-child{border:0}.stats b{display:block;font:700 2.6rem var(--disp);color:var(--accent)}@media(max-width:720px){.hero{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stats div{border-left:0;border-top:1px solid var(--line)}}</style>
+<header class="w hero">
+<div><div class="m">MS Mechanical Engineering · Texas Tech · Graduating Aug 2027</div>
+<h1>I make assembly work <span>clear and repeatable.</span></h1>
+<p>Manufacturing engineer in training, with shop-floor experience at Modine, Hyundai Motors and Daewoo Battery. I'm looking for full-time manufacturing, process, quality, maintenance and mechanical roles in automotive, semiconductor and data center cooling.</p></div>
+<figure><svg viewBox="0 0 360 250" role="img" aria-label="Schematic of shock waves and expansion fans around a diamond airfoil in supersonic flow">
+<g stroke="var(--line)" fill="none"><path d="M0 45H90M0 85H90M0 125H80M0 165H90M0 205H90"/></g>
+<path d="M90 125L180 103L270 125L180 147Z" fill="var(--ink)"/>
+<g stroke="var(--accent)" stroke-width="2" fill="none"><path d="M90 125L190 15M90 125L190 235M270 125L350 40M270 125L350 210"/></g>
+<g stroke="var(--mute)" stroke-dasharray="4 4" fill="none"><path d="M180 103L225 20M180 103L250 30M180 103L275 45M180 147L225 230M180 147L250 220M180 147L275 205"/></g>
+<g font-family="monospace" font-size="11" fill="var(--mute)"><text x="8" y="30">M &gt; 1</text><text x="112" y="40">shock</text><text x="236" y="16">expansion</text></g></svg>
+<figcaption class="m">Sketch of the flow case from my CFD solver project (not solver output)</figcaption></figure>
+</header>
+<div class="w"><div class="stats"><div><b>3</b>manufacturing companies: Modine, Hyundai Motors, Daewoo Battery</div><div><b>MS</b>Mechanical Engineering at Texas Tech</div><div><b>2027</b>available for full-time roles after August graduation</div></div></div>
+
+<style>.wing{width:100%;height:300px;background:var(--panel);border:1px solid var(--line);touch-action:pan-y;cursor:grab}.bar{position:fixed;left:0;top:0;height:3px;background:var(--accent);z-index:3;width:0}.card{transition:transform .2s}.card:hover{transform:translateY(-4px)}@keyframes rise{from{transform:translateY(18px)}to{transform:none}}.hero>*{animation:rise .7s ease-out}.in{animation:rise .6s ease-out}</style>
+<div class="bar" aria-hidden="true"></div>
+<section id="now"><div class="w"><h2>Now</h2><div class="grid">
+<div class="card"><h3>Finishing my MS</h3><p><b id="left">August 2027</b></p><div class="m">Texas Tech University</div></div>
+<div class="card"><h3>Looking for full-time roles</h3><p>Manufacturing, process, quality, maintenance and mechanical engineering.</p><div class="m">Automotive · Semiconductor · Data center cooling</div></div>
+</div></div></section>
+
+<style>.f{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.f button{font:500 .85rem var(--body);padding:6px 14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}.f button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}.job{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:22px 0;border-top:1px dashed var(--line)}.job[hidden]{display:none}.job ul{padding-left:18px;margin-top:8px;max-width:68ch}@media(max-width:640px){.job{grid-template-columns:1fr;gap:4px}}</style>
+<section id="experience"><div class="w"><h2>Experience</h2>
+<div class="f" role="group" aria-label="Filter experience"><button data-f="all" aria-pressed="true">All</button><button data-f="mfg" aria-pressed="false">Manufacturing</button><button data-f="qual" aria-pressed="false">Quality</button><button data-f="design" aria-pressed="false">Design</button></div>
+<article class="job" data-t="mfg qual"><div class="m">Jun – Dec 2026<br>Jefferson City, MO</div><div><h3>Engineering Co-op, Modine Manufacturing</h3><ul><li>Wrote and improved work instructions, including picture-based ones.</li><li>Supported time study, continuous improvement and 5S work.</li><li>Worked on quality testing, root-cause problem solving and troubleshooting.</li></ul></div></article>
+<article class="job" data-t="mfg design"><div class="m">Internship</div><div><h3>Body Shop Intern, Hyundai Motors</h3><ul><li>Worked on fixture redesign and process improvement for body fixtures and welding process control.</li></ul></div></article>
+<article class="job" data-t="mfg qual"><div class="m">Full role</div><div><h3>Process Executive, Daewoo Battery</h3><ul><li>Handled injection moulding operations and battery assembly, with Cpk process capability analysis.</li></ul></div></article>
+<article class="job" data-t="design"><div class="m">Texas Tech</div><div><h3>Drivetrain Engineer, Red Raider Racing</h3><ul><li>Drivetrain engineering on Texas Tech's formula racing team.</li></ul></div></article>
+</div></section>
+
+<style>.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--accent);padding:20px}.card p{margin:10px 0}</style>
+<section id="projects"><div class="w"><h2>Projects</h2><div class="grid">
+<div class="card"><h3>Supersonic flow solver</h3><p>A Python solver for the 2D Euler and Navier-Stokes equations over a diamond airfoil, using the AUSM flux scheme on a body-fitted grid. Compared first-order, second-order and TVD-limited reconstruction.</p><div class="m">Python · CFD · ME 5302</div></div>
+<div class="card"><h3>Minimum-torque robot motion</h3><p>Inverse kinematics that minimizes joint torque for the 4-DOF OpenMANIPULATOR-X arm, built on recursive Lagrangian dynamics and solved with SLSQP.</p><div class="m">Python · Robotics · ME 5317</div></div>
+</div></div></section>
+
+<section id="model"><div class="w"><h2>Diamond airfoil in 3D</h2><canvas class="wing" id="wing" role="img" aria-label="Rotating wireframe of a wing with a diamond cross-section"></canvas><p class="m">Drag sideways to turn it. Illustration of the shape studied in my flow solver.</p></div></section>
+
+<section id="skills"><div class="w"><h2>Skills</h2><div class="grid">
+<div><h3>Manufacturing</h3><p>Standard work instructions, one-point lessons, 5S, Kata, time study, fixture design, line design</p></div>
+<div><h3>Quality</h3><p>Cpk analysis, root-cause problem solving, end-of-line test troubleshooting, welding process control</p></div>
+<div><h3>Design and analysis</h3><p>SolidWorks, AutoCAD, Python, numerical methods, robot dynamics, elasticity</p></div>
+</div></div></section>
+
+<section id="education"><div class="w"><h2>Education</h2><h3>MS Mechanical Engineering, Texas Tech University</h3><p>Expected August 2027. Awarded a competitive scholarship in the first year.</p><p class="m">Numerical Methods in Fluid Mechanics · Robot and Machine Dynamics · Elasticity · Analysis of Engineering Systems · Functional Materials</p></div></section>
+
+<section id="contact"><div class="w"><h2>Hiring for 2027? Let's talk.</h2><p><a href="mailto:alsher@ttu.edu">alsher@ttu.edu</a></p></div></section>
+<script>
+const b=[...document.querySelectorAll('.f button')];
+b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));document.querySelectorAll('.job').forEach(j=>j.hidden=x.dataset.f!=='all'&&!j.dataset.t.split(' ').includes(x.dataset.f))});
+
+const g=new Date(),n=(2027-g.getFullYear())*12+7-g.getMonth();
+if(n>0)document.getElementById('left').textContent=n+(n>1?' months':' month')+' to graduation (August 2027)';
+const bar=document.querySelector('.bar');
+addEventListener('scroll',()=>{bar.style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%'},{passive:true});
+if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.job,.card').forEach(e=>o.observe(e))}
+const c=document.getElementById('wing'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let a=.7,drag=null;
+const P=[];for(let i=0;i<=8;i++){const z=-1.6+i*.4;P.push([[-1,0,z],[0,.22,z],[1,0,z],[0,-.22,z]])}
+function draw(){const w=c.clientWidth,h=c.clientHeight,d=devicePixelRatio||1;if(c.width!==w*d||c.height!==h*d){c.width=w*d;c.height=h*d}x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);
+const k=Math.min(w/4.4,h/2.4),q=([px,py,pz])=>{const X=px*Math.cos(a)+pz*Math.sin(a),Z=-px*Math.sin(a)+pz*Math.cos(a),Y=py*.94-Z*.34,D=py*.34+Z*.94,f=5/(5+D);return[w/2+X*k*f,h/2-Y*k*f]};
+const css=getComputedStyle(document.documentElement);
+const line=(pts,col)=>{x.strokeStyle=col;x.beginPath();pts.forEach((p,i)=>{const[u,v]=q(p);i?x.lineTo(u,v):x.moveTo(u,v)});x.stroke()};
+P.forEach((r,i)=>line([...r,r[0]],css.getPropertyValue(i%8?'--mute':'--accent')));
+for(let j=0;j<4;j++)line(P.map(r=>r[j]),css.getPropertyValue('--ink'))}
+c.onpointerdown=e=>{drag=e.clientX;c.setPointerCapture(e.pointerId)};
+c.onpointermove=e=>{if(drag!==null){a+=(e.clientX-drag)*.01;drag=e.clientX}};
+c.onpointerup=c.onpointercancel=()=>drag=null;
+(function loop(){if(!still&&drag===null)a+=.006;draw();requestAnimationFrame(loop)})();
+</script>
+</body>
+</html>
